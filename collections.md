@@ -34,9 +34,10 @@ Documentation for the standard collections
 ## Example:
 
 ```lisp
-(define foo (object "a" 5)) # key: "a", value: 5
+(define foo (object "a" 5 "b" false)) # key: "a", value: 5 | key: "b", value: false
 (print foo) # {
             #     a => 5,
+            #     b => false;
             # }
 ```
 
@@ -61,4 +62,23 @@ Documentation for the standard collections
 (var a (list 4 5))
 (set a (push a 6))
 (print a) # [4, 5, 6]
+```
+
+## index
+
+- @name: @
+- @args: 
+  - collection: the collection to index
+  - index: the index to search at
+- @returns: any
+- @details: returns the element at position `index` in `collection`.
+- @panics:
+  - collection is not of type `string`, `list` or `object`.
+  - index is out of bounds (or does not exists for `object`).
+
+## Example:
+
+```lisp
+(define foo (object "a" 4 "b" false))
+(print (@ foo "b")) # false
 ```

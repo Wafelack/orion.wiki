@@ -1,5 +1,7 @@
 # std:fs
 
+Documentation for fs functions
+
 ## exists?
 
 - @name: fs:exists?

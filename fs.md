@@ -2,6 +2,6 @@
 
 ## exists?
 
-@name: fs:exists?
-@args: file -> the file to search for
-@returns: bool
+- @name: fs:exists?
+- @args: file -> the file to search for
+- @returns: bool

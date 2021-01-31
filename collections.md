@@ -28,7 +28,7 @@ Documentation for the standard collections
 - @returns: object
 - @details: creates an object with the specified keys and values
 - @panics:
-  - Number of elements is odd
+  - Number of argumets is odd
   - Keys aren't of type `string`
 
 ## Example:

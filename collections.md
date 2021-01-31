@@ -19,6 +19,8 @@ Documentation for the standard collections
 (print foo) # [4, 5, 6]
 ```
 
+---
+
 ## object
 
 - @name: object
@@ -40,6 +42,8 @@ Documentation for the standard collections
             #     b => false;
             # }
 ```
+
+---
 
 ## push
 
@@ -63,6 +67,8 @@ Documentation for the standard collections
 (set a (push a 6))
 (print a) # [4, 5, 6]
 ```
+
+---
 
 ## index
 

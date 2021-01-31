@@ -16,7 +16,7 @@ Documentation for the standard collections
 
 ```lisp
 (define foo (list 4 5 6))
-(print foo) # [4, 5, 6]
+(print foo) ; [4, 5, 6]
 ```
 
 ---
@@ -37,10 +37,10 @@ Documentation for the standard collections
 
 ```lisp
 (define foo (object "a" 5 "b" false)) # key: "a", value: 5 | key: "b", value: false
-(print foo) # {
-            #     a => 5,
-            #     b => false;
-            # }
+(print foo) ; {
+            ;     a => 5,
+            ;     b => false;
+            ; }
 ```
 
 ---
@@ -65,7 +65,7 @@ Documentation for the standard collections
 ```lisp
 (var a (list 4 5))
 (set a (push a 6))
-(print a) # [4, 5, 6]
+(print a) ; [4, 5, 6]
 ```
 
 ---
@@ -88,3 +88,43 @@ Documentation for the standard collections
 (define foo (object "a" 4 "b" false))
 (print (@ foo "b")) # false
 ```
+
+
+---
+
+## pop
+
+- @name: pop
+- @args: 
+  - collection: the collection to pop
+- @returns: list | string
+- @details: returns the popped collection.
+- @panics:
+  - collection is not of type `string` or `list` .
+
+## Example:
+
+```lisp
+(var a (list 3 4))
+(set a (pop a))
+(print a) ; [3]
+```
+
+
+---
+
+## length
+
+- @name: length
+- @args: 
+  - collection: the collection to get length of
+- @returns: int
+- @details: returns the collection's length.
+- @panics:
+  - collection is not of type `string` or `list`.
+
+## Example:
+
+```lisp
+(define foo (list 4 5 6))
+(print (len foo)) ; 3

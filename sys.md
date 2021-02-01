@@ -36,3 +36,22 @@ Documentation for the standard library system functions
 ```
 
 ---
+
+## exec
+
+- @name: sys:exec
+- @args:
+  - command: the command to execute
+  - args: the arguments to pass to the command
+- @returns: object
+- @details: Executes a command with the given args
+
+### Example:
+
+```lisp
+(define out (sys:exec "echo" (list "Hello")))
+(print (@ out "stdout")) ; Hello\r\n\r\n
+(print (@ out "status")) ; 0
+```
+
+---

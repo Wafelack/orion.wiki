@@ -128,3 +128,28 @@ Documentation for the standard collections
 ```lisp
 (define foo (list 4 5 6))
 (print (len foo)) ; 3
+```
+
+---
+
+## foreach
+
+- @name: foreach
+- @args: 
+  - coll: the colection to iterate over
+  - func: the function to apply to every element
+- @returns: nil
+- @details: Iterates over the elements of a collection and applies a function to each.
+- @panics:
+  - Number of args is incorrect (1 arg for string | list and 2 args for object)
+
+## Example:
+
+```lisp
+(var acc (list))
+(define obj (object "a" 0 "b" 1 "c" 2))
+(foreach obj (lambda (_ v) {
+    (set acc (push acc v)) ; push the value onto acc
+}))
+(print acc) ; [0, 1, 2]
+```

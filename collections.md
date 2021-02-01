@@ -153,3 +153,25 @@ Documentation for the standard collections
 }))
 (print acc) ; [0, 1, 2]
 ```
+
+---
+
+## slice
+
+- @name: slice
+- @args: 
+  - coll: the colection to slice
+  - start: the starting index
+  - end: the ending index
+- @returns: string | list
+- @details: Gets a slice from a collection
+- @panics:
+  - The starting or ending index is out of bounds
+
+## Example:
+
+```lisp
+(var res (list -1 0 1 2 3))
+(set res (slice res 1 4))
+(print res) ; [0, 1, 2]
+```

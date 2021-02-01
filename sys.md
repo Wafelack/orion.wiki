@@ -18,3 +18,21 @@ Documentation for the standard library system functions
 ```
 
 ---
+
+## exit
+
+- @name: sys:exit
+- @args:
+  - code: the exit code
+- @returns: nil
+- @details: Exits the program with the given code
+
+### Example:
+
+```lisp
+(define foo (list 4 5 6))
+(sys:exit 1)
+(print "foo") ; not executed
+```
+
+---

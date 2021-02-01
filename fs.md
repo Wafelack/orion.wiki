@@ -69,3 +69,41 @@ Documentation for fs functions
 ```lisp
 (print (fs:writeFile "not_existent.txt" "a" "bar")) ; false
 ```
+
+---
+
+## createFile
+
+- @name: fs:createFile
+- @args:
+  - file: the file to create
+- @returns: nil
+- @details: Creates a file
+- @panics:
+  - Insufficient permissions to create the file.
+  - The file already exists.
+
+### Example
+
+```lisp
+(fs:createFile "foo")
+```
+
+---
+
+## removeFile
+
+- @name: fs:removeFile
+- @args:
+  - file: the file to create
+- @returns: nil
+- @details: Removes a file.
+- @panics:
+  - Insufficient permissions to remove the file.
+  - The file doesn't exists.
+
+### Example
+
+```lisp
+(fs:removeFile "foo")
+```

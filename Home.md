@@ -13,6 +13,7 @@ Welcome to the orion-lang wiki, it contains the whole standard library docs.
 
 # Index
 
-- [fs - filesystem related functions](./fs)
 - [collections - collections (string, object, list) related functions](./collections)
+- [fs - filesystem related functions](./fs)
 - [misc - all functions that are not in a specific category](./misc)
+- [sys - all the operating system relative functions](./sys)

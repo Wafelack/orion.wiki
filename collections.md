@@ -127,7 +127,7 @@ Documentation for the standard collections
 
 ```lisp
 (define foo (list 4 5 6))
-(print (len foo)) ; 3
+(print (length foo)) ; 3
 ```
 
 ---

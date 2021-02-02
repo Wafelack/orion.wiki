@@ -6,7 +6,7 @@ Documentation for miscellanous functions in the standard library.
 
 - @name: typeof
 - @args:
-  - value: the value to get the type of
+  - value (any): the value to get the type of
 - @return: string
 - @details: Returns the stringified type of the given value
 
@@ -23,7 +23,7 @@ Documentation for miscellanous functions in the standard library.
 
 - @name: import
 - @args:
-  - *files: the files to import
+  - *files (*string): the files to import
 - @return: nil
 - @details: Imports the given files.
 - @panics:
@@ -43,7 +43,7 @@ Documentation for miscellanous functions in the standard library.
 
 - @name: assert
 - @args:
-  - var: the variable to assert
+  - var (bool): the variable to assert it's true
 - @return: nil
 - @details: If `var` is false, the program panics.
 - @panics:
@@ -55,3 +55,23 @@ Documentation for miscellanous functions in the standard library.
 ```lisp
 (assert (= (+ 4 5) 9)) # does nothing, because this is true
 (assert (= (+ 4 5) 9.)) # panics, orion does not cast values
+
+---
+
+## static_cast
+
+- @name: static_cast
+- @args:
+  - type (string): the type to cast the variable to
+  - value (any): the value to cast
+- @return: any
+- @details: Casts a variable to another type
+
+### Example:
+
+```lisp
+(define a 45) ; int
+(define b (static_cast "bool" a)) ; bool
+```
+
+---

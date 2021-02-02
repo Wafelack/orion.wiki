@@ -55,6 +55,7 @@ Documentation for miscellanous functions in the standard library.
 ```lisp
 (assert (= (+ 4 5) 9)) # does nothing, because this is true
 (assert (= (+ 4 5) 9.)) # panics, orion does not cast values
+```
 
 ---
 

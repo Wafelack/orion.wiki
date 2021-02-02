@@ -6,7 +6,7 @@ Documentation for the standard collections
 
 - @name: list
 - @args:
-  - *elements:  the elements to add
+  - *elements (*any):  the elements to add
 - @returns: list
 - @details: creates a list with the specified elements
 - @panics:
@@ -25,8 +25,8 @@ Documentation for the standard collections
 
 - @name: object
 - @args: 
-  - *keys: the keys of the object
-  - *values: the corresponding values
+  - *keys (*string): the keys of the object
+  - *values (*any): the corresponding values
 - @returns: object
 - @details: creates an object with the specified keys and values
 - @panics:
@@ -51,14 +51,15 @@ Documentation for the standard collections
 - @args: 
   - collection: the collection to edit
   - if `collection` is an object:
-    - key: the key to add
-    - value: the corresponding value
+    - key (string): the key to add
+    - value (any): the corresponding value
   - else
-    - elem: the element to push
+    - elem (any): the element to push
 - @returns: list | object | string
 - @details: pushes an element to the collection
 - @panics:
   - collection is not of type `string`, `list` or `object`.
+  - (lists only) Value isn't of the same type as the other list values.
 
 ## Example:
 
@@ -74,8 +75,8 @@ Documentation for the standard collections
 
 - @name: @
 - @args: 
-  - collection: the collection to index
-  - index: the index to search at
+  - collection (list | object | string): the collection to index
+  - index (int): the index to search at
 - @returns: any
 - @details: returns the element at position `index` in `collection`.
 - @panics:
@@ -96,11 +97,9 @@ Documentation for the standard collections
 
 - @name: pop
 - @args: 
-  - collection: the collection to pop
+  - collection (list | string): the collection to pop
 - @returns: list | string
 - @details: returns the popped collection.
-- @panics:
-  - collection is not of type `string` or `list` .
 
 ## Example:
 
@@ -117,11 +116,9 @@ Documentation for the standard collections
 
 - @name: length
 - @args: 
-  - collection: the collection to get length of
+  - collection (list | string): the collection to get length of
 - @returns: int
 - @details: returns the collection's length.
-- @panics:
-  - collection is not of type `string` or `list`.
 
 ## Example:
 
@@ -136,8 +133,8 @@ Documentation for the standard collections
 
 - @name: foreach
 - @args: 
-  - coll: the colection to iterate over
-  - func: the function to apply to every element
+  - coll (string | list | object): the colection to iterate over
+  - func (lambda): the function to apply to every element
 - @returns: nil
 - @details: Iterates over the elements of a collection and applies a function to each.
 - @panics:
@@ -160,9 +157,9 @@ Documentation for the standard collections
 
 - @name: slice
 - @args: 
-  - coll: the colection to slice
-  - start: the starting index
-  - end: the ending index
+  - coll (list | string): the colection to slice
+  - start (int): the starting index
+  - end (int): the ending index
 - @returns: string | list
 - @details: Gets a slice from a collection
 - @panics:

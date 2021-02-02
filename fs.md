@@ -6,7 +6,7 @@ Documentation for fs functions
 
 - @name: fs:exists?
 - @args:
-  - file: the fs element to search for
+  - file (string): the fs element to search for
 - @returns: bool
 - @details: Checks if a filesystem object exists.
 
@@ -22,7 +22,7 @@ Documentation for fs functions
 
 - @name: fs:readDir
 - @args:
-  - path: the directory to read
+  - path (string): the directory to read
 - @returns: list
 - @details: Reads a directory recursively.
 
@@ -38,7 +38,7 @@ Documentation for fs functions
 
 - @name: fs:readFile
 - @args:
-  - file: the file to read
+  - file (string): the file to read
 - @returns: string
 - @details: Reads a file into a string.
 - @panics:
@@ -56,9 +56,9 @@ Documentation for fs functions
 
 - @name: fs:writeFile
 - @args:
-  - file: the file to write
-  - mode: the mode to use (**a**ppend or **w**rite)
-  - toWrite: the string to write
+  - file (string): the file to write
+  - mode (string): the mode to use (**a**ppend or **w**rite)
+  - toWrite (string): the string to write
 - @returns: bool
 - @details: Writes a string into a file.
 - @panics:
@@ -76,7 +76,7 @@ Documentation for fs functions
 
 - @name: fs:createFile
 - @args:
-  - file: the file to create
+  - file (string): the file to create
 - @returns: nil
 - @details: Creates a file
 - @panics:
@@ -95,7 +95,7 @@ Documentation for fs functions
 
 - @name: fs:removeFile
 - @args:
-  - file: the file to create
+  - file (string): the file to create
 - @returns: nil
 - @details: Removes a file.
 - @panics:

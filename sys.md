@@ -6,7 +6,7 @@ Documentation for the standard library system functions
 
 - @name: sys:breakpoint
 - @args:
-  - (optional) name: the breakpoint's name
+  - ?name (string): the breakpoint's name
 - @returns: nil
 - @details: Pauses the execution, displays the scopes, and waits for user input to continue program
 
@@ -23,7 +23,7 @@ Documentation for the standard library system functions
 
 - @name: sys:exit
 - @args:
-  - code: the exit code
+  - code (int): the exit code
 - @returns: nil
 - @details: Exits the program with the given code
 
@@ -41,8 +41,8 @@ Documentation for the standard library system functions
 
 - @name: sys:exec
 - @args:
-  - command: the command to execute
-  - args: the arguments to pass to the command
+  - command (string): the command to execute
+  - args (list[string]): the arguments to pass to the command
 - @returns: object
 - @details: Executes a command with the given args
 

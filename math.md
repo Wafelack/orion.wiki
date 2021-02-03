@@ -197,3 +197,39 @@ Documentation for the standard math fonctions
 ```
 
 ---
+
+## initRng
+
+- @name: math:initRng
+- @args:
+  - (optional) seed (int): The seed for the pseudo random number generator
+- @returns: nil
+- @details: Initializes the pseudo random number generator
+
+### Example:
+
+```lisp
+(math:initRng 19022007)
+```
+
+---
+
+## rand
+
+- @name: math:rand
+- @args:
+  - min (int): the minimum number
+  - max (int): the maximum number
+- @returns: int
+- @details: Returns a pseudo random number with min <= n <= max
+
+:warning: This **must not** be used for cryptographic or security usage.
+
+### Example:
+
+```lisp
+(math:initRng)
+(print (math:rand 0 100))
+```
+
+---

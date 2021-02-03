@@ -24,7 +24,7 @@ Documentation for the standard math fonctions
 - @args:
   - n (float): the number
 - @returns: float
-- @details: Returns the cosine of a number (degrees)
+- @details: Returns the cosine of a number (radians)
 
 ### Example:
 
@@ -40,7 +40,7 @@ Documentation for the standard math fonctions
 - @args:
   - n (float): the number
 - @returns: float
-- @details: Returns the sine of a number (degrees)
+- @details: Returns the sine of a number (radians)
 
 ### Example:
 
@@ -56,7 +56,7 @@ Documentation for the standard math fonctions
 - @args:
   - n (float): the number
 - @returns: float
-- @details: Returns the tangent of a number (degrees)
+- @details: Returns the tangent of a number (radians)
 
 ### Example:
 
@@ -71,7 +71,7 @@ Documentation for the standard math fonctions
 - @args:
   - n (float): the number
 - @returns: float
-- @details: Returns the arc cosine of a number (degrees)
+- @details: Returns the arc cosine of a number (radians)
 
 ### Example:
 
@@ -87,7 +87,7 @@ Documentation for the standard math fonctions
 - @args:
   - n (float): the number
 - @returns: float
-- @details: Returns the arcsine of a number (degrees)
+- @details: Returns the arcsine of a number (radians)
 
 ### Example:
 
@@ -103,7 +103,7 @@ Documentation for the standard math fonctions
 - @args:
   - n (float): the number
 - @returns: float
-- @details: Returns the arctangent of a number (degrees)
+- @details: Returns the arctangent of a number (radians)
 
 ### Example:
 

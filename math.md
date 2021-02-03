@@ -2,6 +2,11 @@
 
 Documentation for the standard math fonctions
 
+## PI
+
+- @name: math:PI
+- @value: 3.1415926535897932384626423832795028841971693993751058209749445923
+
 ## odd
 
 - @name: math:odd

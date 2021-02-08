@@ -172,3 +172,74 @@ Documentation for the standard collections
 (set res (slice res 1 4))
 (print res) ; [0, 1, 2]
 ```
+
+---
+
+## some
+
+- @name: some
+- @args: 
+  - val (any): The value to pack
+- @returns: Option<any>
+- @details: Returns Some(val)
+
+## Example:
+
+```lisp
+(define a (some "bar"))
+(print a); Some(bar)
+```
+
+---
+
+## none
+
+- @name: none
+- @returns: Option<any>
+- @details: Returns None
+
+## Example:
+
+```lisp
+(define a (none))
+(print a); None
+```
+
+---
+
+## unwrap
+
+- @name: ?
+- @args: 
+  - opt (Option<any>): The variable to unwrap
+- @returns: any
+- @details: Returns the value contained in opt if it is Some
+- @panics:
+  - opt is None
+
+## Example:
+
+```lisp
+(define a (some "foo"))
+(print (? a)) ; foo
+```
+
+---
+
+## unwrap_or
+
+- @name: ?=>
+- @args: 
+  - opt (Option<any>): The variable to unwrap
+  - val (any): The value to return if opt is None
+- @returns: any
+- @details: Returns the value contained in opt if it is Some or val if it is None
+
+## Example:
+
+```lisp
+(define a (none))
+(print (?=> a "foo")) ; foo
+```
+
+---
